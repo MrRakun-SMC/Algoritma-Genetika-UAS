@@ -1,0 +1,59 @@
+﻿Hari,Waktu,Prodi,Mata Kuliah,Kode,Semester,SKS,Dosen,Ruang
+SENIN,08.40 - 09.30,S-1 TI,Kecerdasan Buatan,UTS011,III,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",FT-2
+SENIN,09.30 - 10.20,S-1 TI,Kecerdasan Buatan,UTS011,III,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",FT-2
+SENIN,09.30 - 10.20,S-1 TI,Pengolahan Citra Digital,UTS019,V,3,"Novera Kristianti, S.T., M.T.",FT-5
+SENIN,10.20 - 11.10,S-1 TI,Kecerdasan Buatan,UTS011,III,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",FT-2
+SENIN,10.20 - 11.10,S-1 TI,Pengolahan Citra Digital,UTS019,V,3,"Novera Kristianti, S.T., M.T.",FT-5
+SENIN,11.10 - 12.00,S-1 TI,Pengolahan Citra Digital,UTS019,V,3,"Novera Kristianti, S.T., M.T.",FT-5
+SENIN,12.50 - 13.40,S-1 TI,Arsitektur dan Organisasi Komputer,UTS006,I,3,"Drs. Jadiaman Parhusip, M.Kom.",FT-2
+SENIN,13.40 - 14.30,S-1 TI,Interaksi Manusia dan Komputer,UTS013,III,3,"Licantik, S.Kom., M.Kom.",FT-1
+SENIN,13.40 - 14.30,S-1 TI,Arsitektur dan Organisasi Komputer,UTS006,I,3,"Drs. Jadiaman Parhusip, M.Kom.",FT-2
+SENIN,14.30 - 15.20,S-1 TI,Interaksi Manusia dan Komputer,UTS013,III,3,"Licantik, S.Kom., M.Kom.",FT-1
+SENIN,14.30 - 15.20,S-1 TI,Arsitektur dan Organisasi Komputer,UTS006,I,3,"Drs. Jadiaman Parhusip, M.Kom.",FT-2
+SENIN,15.20 - 16.10,S-1 TI,Interaksi Manusia dan Komputer,UTS013,III,3,"Licantik, S.Kom., M.Kom.",FT-1
+SENIN,16.10 - 17.00,S-1 TI,Data Mining,UTS020,V,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",FT-5
+SELASA,07.00 - 07.50,S-1 TI,Jaringan Komputer,UTS010,III,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-3
+SELASA,07.50 - 08.40,S-1 TI,Aljabar Vektor dan Matriks,UTS005,I,3,"Felicia Sylviana, S.T., M.M.",FT-1
+SELASA,07.50 - 08.40,S-1 TI,Jaringan Komputer,UTS010,III,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-3
+SELASA,07.50 - 08.40,S-1 TI,Jaringan Syaraf Tiruan,UTS018,V,3,"Novera Kristianti, S.T., M.T.",FT-3
+SELASA,08.40 - 09.30,S-1 TI,Aljabar Vektor dan Matriks,UTS005,I,3,"Felicia Sylviana, S.T., M.M.",FT-1
+SELASA,08.40 - 09.30,S-1 TI,Jaringan Komputer,UTS010,III,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-3
+SELASA,08.40 - 09.30,S-1 TI,Jaringan Syaraf Tiruan,UTS018,V,3,"Novera Kristianti, S.T., M.T.",FT-3
+SELASA,09.30 - 10.20,S-1 TI,Aljabar Vektor dan Matriks,UTS005,I,3,"Felicia Sylviana, S.T., M.M.",FT-1
+SELASA,09.30 - 10.20,S-1 TI,Jaringan Syaraf Tiruan,UTS018,V,3,"Novera Kristianti, S.T., M.T.",FT-3
+SELASA,10.20 - 11.10,S-1 TI,Basis Data I,UTS008,III,3,"Licantik, S.Kom., M.Kom.",FT-1
+SELASA,11.10 - 12.00,S-1 TI,Basis Data I,UTS008,III,3,"Licantik, S.Kom., M.Kom.",FT-1
+SELASA,12.00 - 12.50,S-1 TI,Basis Data I,UTS008,III,3,"Licantik, S.Kom., M.Kom.",FT-1
+SELASA,12.00 - 12.50,S-1 TI,Kalkulus I,UTS001,I,3,"Abertun Sagit Sahay, S.T., M.Eng.",FT-4
+SELASA,12.50 - 13.40,S-1 TI,Kalkulus I,UTS001,I,3,"Abertun Sagit Sahay, S.T., M.Eng.",FT-4
+SELASA,13.40 - 14.30,S-1 TI,Kalkulus I,UTS001,I,3,"Abertun Sagit Sahay, S.T., M.Eng.",FT-4
+RABU,07.50 - 08.40,S-1 TI,Pemrograman Berorientasi Objek,UTS009,III,3,"Widiatry, S.T., M.T.",FT-1
+RABU,08.40 - 09.30,S-1 TI,Pemrograman Berorientasi Objek,UTS009,III,3,"Widiatry, S.T., M.T.",FT-1
+RABU,09.30 - 10.20,S-1 TI,Pemrograman Berorientasi Objek,UTS009,III,3,"Widiatry, S.T., M.T.",FT-1
+RABU,12.50 - 13.40,S-1 TI,Pengantar Teknik Informatika,UTS002,I,3,"Felicia Sylviana, S.T., M.M.",FT-1
+RABU,13.40 - 14.30,S-1 TI,Pengantar Teknik Informatika,UTS002,I,3,"Felicia Sylviana, S.T., M.M.",FT-1
+RABU,13.40 - 14.30,S-1 TI,Analisis dan Desain Perangkat Lunak,UTS014,III,3,"Abertun Sagit Sahay, S.T., M.Eng.",FT-3
+RABU,14.30 - 15.20,S-1 TI,Pengantar Teknik Informatika,UTS002,I,3,"Felicia Sylviana, S.T., M.M.",FT-1
+RABU,14.30 - 15.20,S-1 TI,Analisis dan Desain Perangkat Lunak,UTS014,III,3,"Abertun Sagit Sahay, S.T., M.Eng.",FT-3
+RABU,14.30 - 15.20,S-1 TI,Technopreneurship,UTS016,V,3,"Drs. Jadiaman Parhusip, M.Kom.",FT-4
+RABU,15.20 - 16.10,S-1 TI,Analisis dan Desain Perangkat Lunak,UTS014,III,3,"Abertun Sagit Sahay, S.T., M.Eng.",FT-3
+RABU,15.20 - 16.10,S-1 TI,Technopreneurship,UTS016,V,3,"Drs. Jadiaman Parhusip, M.Kom.",FT-4
+RABU,16.10 - 17.00,S-1 TI,Technopreneurship,UTS016,V,3,"Drs. Jadiaman Parhusip, M.Kom.",FT-4
+KAMIS,07.00 - 07.50,S-1 TI,Sistem Digital,UTS007,I,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-2
+KAMIS,07.50 - 08.40,S-1 TI,Sistem Digital,UTS007,I,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-2
+KAMIS,08.40 - 09.30,S-1 TI,Sistem Digital,UTS007,I,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-2
+KAMIS,09.30 - 10.20,S-1 TI,Logika Diskrit,UTS003,I,3,"Widiatry, S.T., M.T.",FT-1
+KAMIS,10.20 - 11.10,S-1 TI,Logika Diskrit,UTS003,I,3,"Widiatry, S.T., M.T.",FT-1
+KAMIS,11.10 - 12.00,S-1 TI,Logika Diskrit,UTS003,I,3,"Widiatry, S.T., M.T.",FT-1
+KAMIS,12.00 - 12.50,S-1 TI,Kompleksitas Algoritma,UTS012,III,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",FT-3
+KAMIS,12.50 - 13.40,S-1 TI,Kompleksitas Algoritma,UTS012,III,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",FT-3
+KAMIS,13.40 - 14.30,S-1 TI,Kompleksitas Algoritma,UTS012,III,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",FT-3
+KAMIS,13.40 - 14.30,S-1 TI,Algoritma dan Pemrograman I,UTS004,I,3,"Widiatry, S.T., M.T.",FT-4
+KAMIS,14.30 - 15.20,S-1 TI,Algoritma dan Pemrograman I,UTS004,I,3,"Widiatry, S.T., M.T.",FT-4
+KAMIS,15.20 - 16.10,S-1 TI,Algoritma dan Pemrograman I,UTS004,I,3,"Widiatry, S.T., M.T.",FT-4
+JUMAT,07.00 - 07.50,S-1 TI,Metodologi Penelitian,UTS015,V,3,"Felicia Sylviana, S.T., M.M.",FT-5
+JUMAT,07.50 - 08.40,S-1 TI,Metodologi Penelitian,UTS015,V,3,"Felicia Sylviana, S.T., M.M.",FT-5
+JUMAT,08.40 - 09.30,S-1 TI,Metodologi Penelitian,UTS015,V,3,"Felicia Sylviana, S.T., M.M.",FT-5
+JUMAT,10.20 - 11.10,S-1 TI,Keamanan Data dan Informasi,UTS017,V,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-3
+JUMAT,11.10 - 12.00,S-1 TI,Keamanan Data dan Informasi,UTS017,V,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-3
+JUMAT,12.00 - 12.50,S-1 TI,Keamanan Data dan Informasi,UTS017,V,3,"Liyando Hermawan Hasibuan, S.T., M.Kom.",FT-3
