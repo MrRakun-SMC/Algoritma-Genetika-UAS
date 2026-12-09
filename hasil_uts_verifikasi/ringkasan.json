@@ -1,0 +1,35 @@
+{
+    "metode": "AG UTS",
+    "jumlah_run": 30,
+    "seed_awal": 1,
+    "seed_akhir": 30,
+    "verifikasi_klaim_fitness_1": {
+        "jumlah_run_diuji": 30,
+        "jumlah_run_fitness_uts_1": 30,
+        "jumlah_run_fitness_global_1": 0,
+        "kesimpulan_fitness_uts": "OPSI_2_SELURUH_RUN (Semua 30/30 run memperoleh fitness 1,0000)",
+        "kesimpulan_fitness_global": "TIDAK_TERCAPAI (0/30 run mencapai fitness 1,0000)"
+    },
+    "parameter": {
+        "populasi": 100,
+        "generasi_maksimum": 200,
+        "crossover_probability": 0.8,
+        "mutation_probability": 0.05,
+        "elitisme": 2,
+        "seleksi": "turnamen",
+        "crossover": "uniform"
+    },
+    "objektif_rata_rata": 34.333333333333336,
+    "objektif_sd": 10.226177812050706,
+    "fitness_uts_rata_rata": 1.0,
+    "fitness_uts_sd": 0.0,
+    "fitness_uts_maks": 1.0,
+    "fitness_global_rata_rata": 0.03497616508912457,
+    "fitness_global_sd": 0.03217951241559141,
+    "fitness_global_maks": 0.2,
+    "soft_rata_rata": 30.233333333333334,
+    "soft_sd": 9.227706904352981,
+    "run_valid": 30,
+    "runtime_rata_rata_detik": 0.2743869866671351,
+    "runtime_sd_detik": 0.06466075789972175
+}
